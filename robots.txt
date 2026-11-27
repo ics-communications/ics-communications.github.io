@@ -1,0 +1,37 @@
+# ics-communications.github.io serves the ICS project sites (/ics-site/,
+# /philosophy/ and others). Search engines may crawl everything; pages that
+# shouldn't appear in results carry their own noindex tag, which they need
+# to be able to read.
+#
+# AI crawlers are kept off the referee page: each referee's link carries a
+# private token and leads to a confidential letter form.
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: Meta-ExternalFetcher
+User-agent: Amazonbot
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: Diffbot
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+User-agent: YouBot
+User-agent: Timpibot
+User-agent: ImagesiftBot
+User-agent: omgili
+Disallow: /ics-site/academics/reference.html
+
+User-agent: *
+Allow: /
